@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demo — [Dealer Name] | Find Your Next Ride</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.umd.min.js"></script>
+  <style>
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+    .fade-in { opacity: 0; transform: translateY(10px); animation: fadeInUp 0.8s ease-out forwards; }
+    @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+
+    /* Glowing hover effects */
+    .hover-glow:hover {
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+      transition: box-shadow 0.3s ease;
+    }
+
+    /* Soft pulse animation for CTAs */
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 rgba(34,197,94,0.7); }
+      50% { transform: scale(1.05); box-shadow: 0 0 20px rgba(34,197,94,0.6); }
+    }
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-gray-900 via-neutral-900 to-gray-800 text-gray-100 antialiased">
+  <!-- NAV -->
+  <header class="max-w-6xl mx-auto p-6 flex items-center justify-between fade-in hover-glow" style="animation-delay:0.1s">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 bg-white/10 rounded-md flex items-center justify-center"> 
+        <span class="font-semibold">DR</span>
+      </div>
+      <div>
+        <h1 class="text-xl font-bold">[Dealer Name]</h1>
+        <p class="text-sm text-gray-400">Quality cars • Fair prices • WhatsApp leads</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 items-center">
+      <a href="#inventory" class="text-sm hover:text-white">Inventory</a>
+      <a href="#how" class="text-sm hover:text-white">How it Works</a>
+      <a href="#contact" class="text-sm hover:text-white">Contact</a>
+      <a href="#" class="ml-2 inline-flex items-center px-4 py-2 bg-green-600 text-black rounded-md font-semibold pulse">WhatsApp</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto p-6 grid md:grid-cols-2 gap-8 items-center fade-in hover-glow" style="animation-delay:0.2s">
+    <div class="space-y-4">
+      <h2 class="text-4xl font-extrabold leading-tight">Find Your Next Ride Today</h2>
+      <p class="text-gray-300 max-w-xl">Browse selected, well-maintained cars with transparent prices. Message us on WhatsApp to see more photos, arrange test drives, or negotiate.</p>
+      <div class="flex gap-3">
+        <a href="#inventory" class="px-5 py-3 rounded-md bg-indigo-600 font-semibold hover:scale-105 transition-transform pulse">Browse Inventory</a>
+        <a href="#contact" class="px-5 py-3 rounded-md border border-gray-700 hover:scale-105 transition-transform">Contact Us</a>
+      </div>
+
+      <div class="mt-6 grid grid-cols-2 gap-3">
+        <div class="p-3 glass rounded-md hover:scale-105 hover-glow transition-transform">
+          <p class="text-sm text-gray-300">Certified Pre-Owned</p>
+          <p class="font-bold text-lg">Inspected Cars</p>
+        </div>
+        <div class="p-3 glass rounded-md hover:scale-105 hover-glow transition-transform">
+          <p class="text-sm text-gray-300">Financing Help</p>
+          <p class="font-bold text-lg">Flexible Options</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rounded-xl overflow-hidden shadow-lg bg-gradient-to-br from-gray-800 to-neutral-900 p-4 hover:scale-105 hover-glow transition-transform">
+      <img src="img/2020-toyota-corolla-front.jpg" alt="2020 Toyota Corolla Front" class="w-full h-56 object-cover rounded-md mb-4" onerror="this.onerror=null;this.src='img/fallback-car.jpg';">
+      <div class="flex items-start justify-between">
+        <div>
+          <h3 class="text-xl font-semibold">2020 Toyota Corolla</h3>
+          <p class="text-sm text-gray-400">Automatic • 60,000 km • Full service history</p>
+        </div>
+        <div class="text-right">
+          <p class="text-green-400 font-bold text-lg">K 190,000</p>
+          <a href="https://wa.me/260XXXXXXXXX?text=I'm%20interested%20in%20the%202020%20Toyota%20Corolla" class="mt-2 inline-block bg-green-600 text-black px-3 py-2 rounded-md font-semibold hover:scale-105 transition-transform pulse">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVENTORY -->
+  <section id="inventory" class="max-w-6xl mx-auto p-6 fade-in" style="animation-delay:0.3s">
+    <h3 class="text-2xl font-bold mb-4">Available Cars</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article class="bg-gray-900 rounded-lg overflow-hidden shadow-md hover:scale-105 hover-glow transition-transform">
+        <img src="img/2018-honda-civic-side.jpg" alt="Sample 1" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='img/fallback-car.jpg';">
+        <div class="p-4">
+          <h4 class="font-semibold">Sample 1</h4>
+          <p class="text-sm text-gray-400">Automatic • 75,000 km</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">K 150,000</span>
+            <a href="https://wa.me/260XXXXXXXXX?text=I'm%20interested%20in%20the%202018%20Honda%20Civic" class="inline-block px-3 py-2 bg-green-600 text-black rounded-md font-semibold hover:scale-105 transition-transform pulse">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bg-gray-900 rounded-lg overflow-hidden shadow-md hover:scale-105 hover-glow transition-transform">
+        <img src="img/2017-mercedes-c200-rear.jpg" alt="Sample 2" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='img/fallback-car.jpg';">
+        <div class="p-4">
+          <h4 class="font-semibold">Sample 2</h4>
+          <p class="text-sm text-gray-400">Automatic • 90,000 km</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">K 320,000</span>
+            <a href="https://wa.me/260XXXXXXXXX?text=I'm%20interested%20in%20the%202017%20Mercedes%20C200" class="inline-block px-3 py-2 bg-green-600 text-black rounded-md font-semibold hover:scale-105 transition-transform pulse">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bg-gray-900 rounded-lg overflow-hidden shadow-md hover:scale-105 hover-glow transition-transform">
+        <img src="img/2019-nissan-xtrail-interior.jpg" alt="2019 Nissan X-Trail" class="w-full h-40 object-cover" onerror="this.onerror=null;this.src='img/fallback-car.jpg';">
+        <div class="p-4">
+          <h4 class="font-semibold">2019 Nissan X-Trail</h4>
+          <p class="text-sm text-gray-400">Automatic • 45,000 km</p>
+          <div class="mt-3 flex items-center justify-between">
+            <span class="font-bold">K 210,000</span>
+            <a href="https://wa.me/260XXXXXXXXX?text=I'm%20interested%20in%20the%202019%20Nissan%20X-Trail" class="inline-block px-3 py-2 bg-green-600 text-black rounded-md font-semibold hover:scale-105 transition-transform pulse">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="max-w-6xl mx-auto p-6 fade-in" style="animation-delay:0.4s">
+    <h3 class="text-2xl font-bold mb-4">How It Works</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="p-4 glass rounded-md hover:scale-105 hover-glow transition-transform">
+        <h4 class="font-semibold">1. List Your Cars</h4>
+        <p class="text-sm text-gray-300">We add your cars with clear photos, prices and WhatsApp buttons so buyers can reach you instantly.</p>
+      </div>
+      <div class="p-4 glass rounded-md hover:scale-105 hover-glow transition-transform">
+        <h4 class="font-semibold">2. Promote</h4>
+        <p class="text-sm text-gray-300">Daily posts and WhatsApp campaigns bring interested buyers to your listings.</p>
+      </div>
+      <div class="p-4 glass rounded-md hover:scale-105 hover-glow transition-transform">
+        <h4 class="font-semibold">3. Close Deals</h4>
+        <p class="text-sm text-gray-300">Buyers contact you directly. You arrange viewing and close the sale — we keep marketing simple and effective.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto p-6 fade-in" style="animation-delay:0.5s">
+    <div class="bg-gray-900 rounded-lg p-6 grid md:grid-cols-2 gap-6 items-center hover-glow">
+      <div>
+        <h3 class="text-2xl font-bold">Ready to List Your Cars?</h3>
+        <p class="text-gray-300">Send us a message on WhatsApp and we'll get your inventory online today.</p>
+        <div class="mt-4">
+          <a href="https://wa.me/260XXXXXXXXX?text=Hi%20I%20want%20to%20list%20my%20cars" class="inline-flex items-center gap-3 px-4 py-3 bg-green-600 text-black rounded-md font-semibold hover:scale-105 transition-transform pulse">Message on WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <div class="bg-black/40 rounded-md p-4">
+          <p class="text-sm text-gray-400">Address</p>
+          <p class="font-semibold">[Dealer physical address here]</p>
+          <p class="mt-3 text-sm text-gray-400">Open: Mon - Sat, 8:00 AM - 6:00 PM</p>
+          <p class="mt-2 text-sm text-gray-400">Phone: +260 XXXXXXXXX</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="max-w-6xl mx-auto p-6 text-center text-sm text-gray-500 fade-in" style="animation-delay:0.6s">
+    <p>Demo site built by [Your Name]. Replace placeholders with real content before showing to clients.</p>
+  </footer>
+</body>
+</html>
